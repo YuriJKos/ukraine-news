@@ -1,9 +1,44 @@
 {
-  "generatedAt": "2026-12-18T21:45:00.946Z",
+  "generatedAt": "2026-12-19T01:05:21.934Z",
   "source": "https://news.google.com/rss/search?q=ukraine+russia+war+when:1d&hl=en-US&gl=US&ceid=US:en",
   "windowHours": 24,
   "count": 20,
   "items": [
+    {
+      "headline": "Russian losses in the war with Ukraine. Mediazona count, updated",
+      "publisher": "Mediazona",
+      "date": "2026-12-19T00:33:21.000Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9POGxIWGd0V1JjX1NkbjhRT0ZsRHVmOXhHNjh6d2dQbzViOFhnMEY4N1hHcHAwdWpYb0ktQnVMUS1TUmo0SkdlZF9keUp1aEVTQnpnV1lXa0ZBZDIzdHp0aTR1Y3Z0QS1xdUQw?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Drones hit three ships off Romania, leaving one captain missing",
+      "publisher": "Al Jazeera",
+      "date": "2026-12-18T23:37:30.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVpjaWhOd3hvN0lVRklOeG5palJiR3B0R0dsYWNqSWE3NmNpaGxoV0xZOUtPOGhQN0pWaWFZN1RBSHFmcE5Ba3RsVjY2eTZsRjVrNHNGSWhXVmstbVJSa1g4Yy11MzBha0pIX0duSVd2eW1xLWQ3eTJyZlR2a0VOTjc4M2lyamVqQmt3cGNKc1lkOUZ6eUNZSm83R3RmQms0bFFJN1ZPc9IBrAFBVV95cUxQc0h6VXY4UmFXN2E1UkVhcGs0RldNQ3Q3T1hLRlVPTWY4dC1idDhYcXhMWV9nZm9zZ2NBZkRLT2RPaXpreW0zdmhObU5jLVRvTnVSVGJWckdkLUVhTUhMbW9UbEZ0NDljeWNrT3RWang1R2J6Y3Y4N21Yd1VQLTcySHhOQklLNk5aM1Rjb214dlFIek1xVnNSU2Y2RElWbVdIZ3h4X1dpUEwzM0VX?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
+      "publisher": "The New York Times",
+      "date": "2026-12-18T23:13:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0MVktNWlHaWhQWksxSndJSEE1N1YzanZoSzlOVkhGeTdraXRLSFNUMzF5TDlQaHp4LUVOTUZTQklMUklSYW1adHZxa3otTHpSdXA3QUNXZFFxZEc2NXlrejJZNEhHZjJuM2VNdzhEVmpZWWpZdWtxczd3QTlzak0?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Ukraine Strikes Russian Refinery Supplying Fuel to Forces in Temporarily Occupied Crimea",
+      "publisher": "UNITED24 Media",
+      "date": "2026-12-18T22:01:37.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUmFsM0UwRjFIZXRhU1JRV3ZkSkVrRHI2bWIwRG1TVHlVTVg3WUtNOXdaTTR5Y1ZRdkpSbXZBdlc5X0xlSkR2c0lzVzQtVWhiSUJTekl0WFgtX2pGU0hCRTNvQ1MwOUJOMkhWYWJpZVhfeXVTLUp4a3FKZ0tTdk5tTzRFU3F2S1EyRjJvd0RzLTBJVmphWDZrTG8xdjBXUWhWWlV6eFYxZU5HQXlOU2pSN0lmbk9KMWY4eTJiMUtRTGNjcXQ4R1N6a0VCWE5kZktE?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Indonesian caught up in Russia’s war with Ukraine struggles to return home",
+      "publisher": "CNA",
+      "date": "2026-12-18T22:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTkFBc0dyekJKTzYtcC15azZlTzdfMVFCZy1sSVota2dGX0RTY2VrNVFpWVFVUFhfeGdKSmU0UF9pT09JRFVVcERlRjdpWkN2YmhabVc5VkVwc3ktbmktQjlEWFp0dlZwcm1iektnTEQ2eTBsTjIzcHhELVhkV1kzYWdlVktQdERiUzRXalRvV3RBZGF1OEZSdDF5UkdJdjFCR1QxeDgtZ3pSZDA?oc=5",
+      "summary": ""
+    },
     {
       "headline": "Ukraine reportedly strikes Russia's Ilsky oil refinery",
       "publisher": "The Kyiv Independent",
@@ -26,6 +61,13 @@
       "summary": ""
     },
     {
+      "headline": "Putin outlines ambitious military modernization plans and vows to achieve goals in Ukraine",
+      "publisher": "The Independent",
+      "date": "2026-12-18T20:46:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1R0ZHJVV005UUY3ZE95bnVwOFVQZ3VYODNHZHhOTUlpeXpYdXptWUVWUmYwckpuWjhYRkJKMVVKdFZ0R2lXS09feFh4MjZUb3FzOEdIRVYtT0RsbzhOalV4V3JBcGJvWi1oRnFVWGdLQnVzNXlvUXFSQWhhU3pWbFoxQkdLM0dFTGh6UUVUMmNXT1I5Zl9HLTR2OURObmtmb2hMeXh3?oc=5",
+      "summary": ""
+    },
+    {
       "headline": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
       "publisher": "Japan Today",
       "date": "2026-12-18T20:35:00.000Z",
@@ -40,15 +82,22 @@
       "summary": ""
     },
     {
-      "headline": "Russian losses in the war with Ukraine. Mediazona count, updated",
-      "publisher": "Mediazona",
-      "date": "2026-12-18T20:17:02.000Z",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9POGxIWGd0V1JjX1NkbjhRT0ZsRHVmOXhHNjh6d2dQbzViOFhnMEY4N1hHcHAwdWpYb0ktQnVMUS1TUmo0SkdlZF9keUp1aEVTQnpnV1lXa0ZBZDIzdHp0aTR1Y3Z0QS1xdUQw?oc=5",
+      "headline": "EU bans exports to Russia of key explosives component after Kyiv Independent investigation",
+      "publisher": "The Kyiv Independent",
+      "date": "2026-12-18T19:56:34.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYU1JX0g2YXZRWEEtdGZ5QV8zanEzTzVvbENqcVF4QVg0RWJjS3ZJM2JHM2RzeXJibFZUZzJWclZlTkRYSUhidWpMNWF5VnJKMmVFLXpsZHo4U3dveDFrMERWNThXdW00b2NMdnJ3WkRUaTBJeXh3TlYyRms5QWdhdWRfeU1sNHBrV1pLdFh2SjNsZ2VlSDdiTU9YUmZnWUVUYXoyTU5JYm1ROW96R3RaU3pEbUdUQ3FpUnIw?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Ukraine Latest: Ukraine Makes Territorial Gains, Hopes Grow for Holiday Ceasefires",
+      "publisher": "Georgia Today",
+      "date": "2026-12-18T19:49:16.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0lNcU1ZVzVoVGd2ZWkxd2VnY29kX1JGNW1lVGhYdl9KMlAyZDJ6X0NtOWo1a1paYzhrVDJzaEstOXNmUmFIZWpBSUQxUnRTM2E3T1Ffbk01QlQxVld3WFRxUnFXX1MwTUtlVThpcFlEdGtRS2ZTUDlIUnNmbnZHRVVfUTZkQ2dIVVBhcmVFbGlHX1J3c2pmM0U3by11eTJidlZFLUhHazQ?oc=5",
       "summary": ""
     },
     {
       "headline": "Russia Reports Blackouts Across Areas It Annexed in Ukraine",
-      "publisher": "Bloomberg.com",
+      "publisher": "Bloomberg",
       "date": "2026-12-18T19:08:03.000Z",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmFId2lObWxTbEZ0TjAzMWszSGJxR2VjM1UwRjFXUzV4S1BBSUJfS29wZGJOcHJzR0xrZHFmYU9sRy1EY0VKMWpqOGZXeU00TFJlbnpVR0xhUWREVV95b0RPS0QybURTQ050ckdkelJwTnBEWTdLU0FCWFg5NnBIbFJ0ZjZOMGtiQnZpRXljSlE5QV9FR0FMUG11R3g1OHI4TVhjczI5dHN1c3RZMWlF?oc=5",
       "summary": ""
@@ -89,59 +138,10 @@
       "summary": ""
     },
     {
-      "headline": "Putin's army advances in Donbas as Wagner group assassins CAPTURE power plant",
-      "publisher": "The Sun",
-      "date": "2026-12-18T17:50:59.000Z",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX0hrc2x6MnBWdDJ1VFk2bElZNGREblRsS3BmakVaZUJEeTJKME9iTTdJREc3U28xdG8xTnJEMWUtb1pMRVNJWFVlOS0xOHh6bDZSQjBMdkJIMTYxeXBFcjNhd0FkbkV2MlpVNDBHZDV5RE9BMGJHbEtXZ21GYmttX2dCaEdiek9QZTV5MkpiV2JwLW9rTE9VaQ?oc=5",
-      "summary": ""
-    },
-    {
       "headline": "Ukraine is given a choice between surrender and death",
       "publisher": "The Kyiv Independent",
       "date": "2026-12-18T17:40:01.000Z",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVHQtVlB5bVVOSlJKaVBUWXRGdWxXTkFZZUdRNnJmY3JEUVRTZWpNRjEzakw2RkxwSW55dGVhQkp3MFZlOUxKQWJ6d3k0NmlvU2hmRnlrRGRTZkN4Q0hTXzVQSE41RnA0Q1laelVfQUI3am1MTUJNRzhUdUdueE5PV3gydUhpVEY0LVE?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "EU forces board Russian shadow fleet tanker in Gulf of Aden",
-      "publisher": "The Kyiv Independent",
-      "date": "2026-12-18T17:32:38.000Z",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaXl1MGw3RWRGXzJOTkdOLTZmQ3dDemRpVEgzZWhfWVMtZE1ma1ZuRnA3WTgwc3hrZ2ZpeUd0MlZ1dlBpNUpaVUEybGJTMVhibjQ1cXBvWnlUUVhfdzFBTjktSlJQdmFWVEVQaTE4ZHRFMm1mV1hKTzhDc243bngxYjNMMFUwcHFKSnNJY1o5Q3JhUQ?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Thanks to a hack of Rosstat, journalists revealed the true number of Russians killed in the war against Ukraine",
-      "publisher": "Українські Національні Новини (УНН)",
-      "date": "2026-12-18T16:58:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTHNtZjExZFlHTUdpaWRjRVpfZkFvX3l2cV9DMDEtaWg3YmpBLS1TSU81ckpBWW5CcWRDRTVvOVU2UEN5M3ByaDlsWFhCdEpSUmVmVkFIOHlxb0RvcEptT2RwUW9DNFdhZVpzQmVpdFY0cG5hX1lEQVlOeWVQLXlacWhVYkxMOHA3VkhHZW1vaWNUZ2daSlBaRld5SkFGRFJnX3ltVDhrWmh3MU5RajNEZEFYZ0ZuWVJCX3RnM1RrUXNacVNnNVhSaGhRNlpVUdIBzAFBVV95cUxPa0pkSnN5OGZtZUhIYUtjbC12SWptcUFBVWk3ZHoybVRzZWdvRk9FNTdnTnB0VjdZV3gxWl9ObDc2enAtX3haYm55Z1NudTM2WFBPUE5hbnVRTGdEQjlyZ3REMlExdlViWm5zbk0wb3pEVEJjOEFMRFFKYmJOYlNJTHQweDRPOHF5TFhVR19kdzVCeERGQXRZRkxCRWJhYTRfZWVwZFA0Yi0xUE5BOG9IVkQ5WkdhMmJaWWJXTl9WSnB4NXBuOHVrRDVVSUs?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "New round of talks between US, Ukraine, Russia may take place after New Year holidays – Zelensky",
-      "publisher": "Ukrinform",
-      "date": "2026-12-18T16:38:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQS1l4NjlRYUg5QXpzUXRPaHk3VEp4alRIWGl6WUtRRm9BM1JnYmZwU2ZyMFU4d0ZSWHNXaHpsVTdMUFJUS3FWVi10ODhOYXhZRERpS0lWWUx1S0dRajZ4bnk1cktuU25fYlU5aFVmSHEzMmd6Q3dsM1hMVFZXTVBEdVBDUVV2VGRzSzBfUHZPQ3JEYlVzM19FbW4wV0twT3pNUTA1cmdyZTBTMUxJQUtyOE5oRFliTFlSSDY5S0dvb2VYWTVzZHduSlh6VHVUZHE4NFlFa0lTcmM5QnI5clA4YtIB5gFBVV95cUxQSXcySFRkcTFuVFRUeDlYY0xGQjA1dWh5MVdkNUhpTVJkOHZRSkM3NVF4Wm9ZbFgzUnpINXpUaTZPblVUdGkybWNuR2Z5WmpaQUhEX0MxNVBac0I2M1RPcEdSU1N0czlXem1OVFkta1E4b09iRVJqRmFoZHk2UHF0TU9EVzN4YVRzbnItUzdMbEtuWXpVb2JjQTBXdzRxaEtaeW5RMl9hOTRQYThUWWNBMDROallFUW94MDBoRVBXcjJKOWI5R251QU94Y3BXZXI2eHFWOG0xajJVNVprUXBvLVEwM2hSZw?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Russian strike sets wooden Ukrainian church ablaze",
-      "publisher": "Al Jazeera",
-      "date": "2026-12-18T16:28:55.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbXROT0xTOXNpZFNLeEU0LU9fREpRS2ZpTlZ2eHB6Znd2X09zZkZQRm85N1NkN2F2Q2hWRmlEejdLTjdQUEM4TVRJaXl1c1BiSkZlUzA3Vm92TjVwa0w1R2ljb2J0c2RTS0FMZndyY0hzbUFaTjh4d0lJWWE5bWZmRzgyVm5UcWo2RnlPZ2dDeHlLWEdoRnNDNjVJOTJwSWpkZzFOdDkzQ2ZIdWxFVjYxM1AzNNIBuAFBVV95cUxNbWVrNUJwdDRlS0E0RThhM1l3Zmh5d2ZjQzVjYlJUUWltb2k0RmMzVldNUVdLMkNXWVBpWS1JNkRuRFdRWjJOOFYtX0dCZkZ5d1BoNl9nZE1kVlQ0ZHM2RTBVNG1QZXUzU09PM3g4S2djZFdMM0N4X1loUXEzVjVDRWNHNkZERXBLeFJSYnM0RFVmQi10MTNHUzJoUi01anRuY1VsSDNCbmFCX1dXaXJIS1FZSE1MU0Uy?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Kyiv links Russia's strikes on Ukraine's grid to Russian energy workers, keeps pushing to sanction the nuclear corporation Rosatom",
-      "publisher": "Euromaidan Press",
-      "date": "2026-12-18T16:23:56.000Z",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUFh2U3lBdVRHbEdrVGVlSmhmM3VVekdtUFBqcENXQjdUVlBwY1dkT1ZVT1d3MWhDRnlmanVRZjc2Mm0xcUZzdWQ5ZXlpWHdSa2NmTkkwLTBTb2N3OTh2Q3p0X3hfbl81dVBKWW9VTC04QjNMTVFTWGgyUkZRdEx3WERyVGw5X0ppT1F3a3lHY05nSGZESWt4ZnlxaGRYbmVySlh1NlhwaTBlS0taaDUtaENjZmZjaU0yN2w0Y3hDWDhUREtuUlAxem1IdGNncXN3UGFOOC1FYkVvYl90cjJJb3hzVW1ZUkpzT1BVTkoxVUN3S1RvMUpzYWN3RQ?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Russia Ukraine War",
-      "publisher": "WV News",
-      "date": "2026-12-18T16:02:39.000Z",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNU8yRUV3OWl1cTZLWWZvV2NwTy1UNlJ4Q242TXFnZFZmelFobnUyRzZvWVRiWVJWRWgyUjUxYVlzeDlXckFoQ3F4WHdvVnpZUG5xZ1FHa0JBa2ZWM2dmVnZLX0tvbHlZSzNaMFpfM196cjBWUVBzcUhYX015THUyeFR5RmpaS1phcGRqdUVucXZIUW5TRXhzU2hPRTBEaFNnMzAyenpBUQ?oc=5",
       "summary": ""
     }
   ]
