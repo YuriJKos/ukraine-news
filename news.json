@@ -1,147 +1,147 @@
 {
-  "generatedAt": "2026-12-27T11:58:30.701Z",
+  "generatedAt": "2026-12-27T17:58:03.682Z",
   "source": "https://news.google.com/rss/search?q=ukraine+russia+war+when:1d&hl=en-US&gl=US&ceid=US:en",
   "windowHours": 24,
   "count": 20,
   "items": [
     {
-      "headline": "Why Putin’s War Goes Beyond NATO: Ukraine’s Independence and Russia’s Imperial Ambitions Explained",
-      "publisher": "Kyiv Post",
-      "date": "2026-12-27T11:39:24.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LMVVMZ3FOemVNd2g1TFRJMl8zZDF5QWYxU3ZwSE9tdTl2YjV1Mlg3ZkpQMHhxWmFIQ1hBMnkzbXVlQUxnNGk2S1pBdFYtSTQ?oc=5",
+      "headline": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
+      "publisher": "WSVN",
+      "date": "2026-12-27T17:48:09.000Z",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GZHJlRzhQeEFVTEMzX2pCMjF3WURYaS0wX0N5enQzQk40d3B3bE9ubmFOUlFFNnlYSElhb0F6Q19nTVpvSUlwTHhacldBSWgwTVpDdEktLWJkQTFsQUdMSE1fSXRLaXdvd3B0SU9sV1hIRUk5NUNYWDhhajI?oc=5",
       "summary": ""
     },
     {
-      "headline": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-      "publisher": "KTVN",
-      "date": "2026-12-27T11:36:21.000Z",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQVllU3VBZUNZVDhiWjRmTURTYzNFb1hHTFo5WWsyM3Mzc3ZTX3lPT0xPOFdKeWo5N0xTNE9XYXlTUENQbkpaWllmdF84azhES2t3UFUtSmNISzlZSExScllXVXEtWjU1ZDg4OWZyU2dza3FQS0pQQzhaTVByeDZCNzdXQ01ZOWRxRkx6UFlzWGkxeURQc09sZkF4SXExbTl1T0RLdVQwQ3I5dDV4Y25YeUt2MjlVbnBGVEJ5Qmd3cTBXdXhmRUp5XzlnNWZNVWVBTHBVRk4wOTR6NzNzVlp6Ni1IS1lSMGh4ek9xZGNnSDhrRTRHcXJRMDM2a01meHNES1JtaW84dw?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Renewed Russian Strikes Kill At Least 5, Damage Energy Infrastructure In Ukraine",
-      "publisher": "Radio Free Europe/Radio Liberty",
-      "date": "2026-12-27T11:13:56.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnkzSGFkME96encxYjNNMEZna3dLbFJuQXY0SDl4dDFtQU05M1loR0VoNGhKbFRaQ29TX1ljMkNaZTBpZi0zSXRHcGt5eWdDNVFEdmVYYm9GTGhxbGphNnpSR0hhYW55VFhaelV3U1hUSmFDdXE1QlF2b1VPaHA3V1NKSS1Ba0JIMGcw0gGOAUFVX3lxTE9oTXEyUC1icFRrRnUteFZPUDVpMWl1d0xienZ6clZJbEhxWUhSUTRtXzRKQ0ZiM0pZc3RKOEx0OXdjc1FaTWg3VC1xRGxEdU85NVpDNE81YmtrVUpzeWx1Sm1hR0daV1JITFBjdGJNS1Z5WU9zSWlCTzRzT0dQUHZrblpNZ1QwV2JKU3pNUnc?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Zelenskyy says Russian strikes kill four, injure 12 in Ukraine",
-      "publisher": "Latest news from Azerbaijan",
-      "date": "2026-12-27T11:00:36.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmMyMl9hcDdTYURidEJGN1RpNEhpTWJGYUREVmZFZ0FVQk0zNlJhdm5UZFVHUmNVRHd4bWpRZzYyRHBvU0kzRHlrRmhyTk5aS2dMSTd1cVJVUFAxWUROVVFDV0xObzZPMHdQemc5MENsZHUzQlgySVlQeXQzQnRnOHBoOERYZ1lrUmc?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Ukraine-Russia war: Russia resumes strikes against Ukrainian targets after ceasefire expires",
-      "publisher": "Mid-Day",
-      "date": "2026-12-27T10:45:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTTA4VHZoNTFrNUVwaUtTM3pBV1VGQVo0VE5DQ3Z4dW5hLVJaTnBBUVA0VWtBYW52bDcwS09RbWlTZmVtLXdYdnU1Rml5NU50RVBRQWdsc3dpY01vZi13Y3VXZlBEV0VaLVFrNGU1VzRINk5nME00dHRXemphb2t5MlJFWEVTMTg0bUd2azk5a0FlVDBTbWxpRmctYjBJOEdQOHhZYnpUb3BzaThScUxtR0RiUVJTTXpQWEpSeGt4UWd6SkpJWUY5d0dyS3U2Q240RDg2eGdrczNrTVQwMU1fLXpR?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "NATO jets scrambled after Putin blitz as Kremlin downplays hopes of talks",
-      "publisher": "The Sun",
-      "date": "2026-12-27T10:31:38.000Z",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV3k2RlBFRFZGYUZRTTNqSGlfcDV5b1VCZEliaENaNTFBVEtwajg3bV9IU1RWdXdRYnp2c05wQVRvSXJZelc1YVFPMHNHUHp3eWtxaExDNGZxWTVyTEVnSjRNVzNuYzFJRU5xRlp2WXNtdkw5eGFSazRZQjF0Z0ZDWXp5cjJPMWQ0VFQ1UkZwekZDZ0JN?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Belarus Puts Security Forces on High Alert and Deploys Troops Near Ukraine",
-      "publisher": "UNITED24 Media",
-      "date": "2026-12-27T10:29:18.000Z",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObHR6QWp0OF9pQzdjam1ZLWtVa2hfdDlmQVpXMDVNeTJXaWxFVWFIQUpXSTk3X3VEbjZjaEhXZVlSbUxUNmhmV0pCY3JvdDRlMk1Qa19mWF9kREhnWUQyeXdOaHFKVkZaNXBpY3RNMk1MWGZXd0UwaEhlYVlTTHMwanpGMjhncDFFWVdaSFRZTDBGRklHbTZDeW9ZazlYQjhyY3duMVdhemhpWFMxcnM0Q1h6Rm5yR3RwTng4Q05B?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Russian business leaders expect another two years of war in Ukraine",
-      "publisher": "BGNES",
-      "date": "2026-12-27T10:28:46.000Z",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZE10MWxMak1OUW5xV09kbEJtX1JRT25zRGtJV2hCNXJNRUdiLUt0NmlickFfX1ZaZk1wZGlVVDhrMFRLSmhTbmxya2g4N2NmbV84NzBGWXJpb3JWT1lsRGRPYV9jUFBOTUVuQ3hNSWlFdlYyb3V4b1AzSmhoTlVUYmVnblI0R2tteDExalFkU0tNWWVRNmVQTHRoSXZfeDA?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Stubb calls Russia top ‘security threat’, says direct Putin talks needed",
-      "publisher": "Yeni Safak English",
-      "date": "2026-12-27T10:05:20.000Z",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVl4WkZuTkRkXzVSYi16dG5MM3E2ckJUZGhsemg2WHNiMHc4cnRJYzZoR29rYU1vQzJQaGRBV3RIb0s1ZHFVcVEwTU1mei1nYlZCdElXNnZnYmhkdk14OVptZFByQjFWZFpxWTM5c01zMjhhZG1lVzVZYWk2bjc0REJCbWRNbjVLcm80WGZDVmJmNktXU21LVGt2NHhXWTJpNXlPYi13eUNNaWhr?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "In Buryatia, losses in Russia’s war against Ukraine are dozens of times higher than in Moscow - NYT",
-      "publisher": "Українські Національні Новини (УНН)",
-      "date": "2026-12-27T10:01:07.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUVuSHBaTE5reldIUi1xUGREeGVzQTFuZ2VQQm9VcUhXcUNDa3ZWZGtSeGdDb0E0YWN0bm9kWVlJSFM4aEtNUjZNWmFibjNuSmloUDhRbDhrTzQ0cEllbGJ4R3Q2VmZZME9tQXVBOUN5bUxtUmdlZ2JaWXc3ZjhMYzBHMzVjakdHT0l4ZGFIZ1I1ZENaM1lWS2s2SkpIX293dG42a3R5YU9aSEhkYTA5azRPMlhOUWkzeWfSAbgBQVVfeXFMT3U1bV9IVEdvWmZMVUlyLVF2SVFvTGVhTDhDaURocUJFVjVJWHJWR3h4WlBSWktnelhSaHpQZUYzbHJ3a2lLX0JoRFlETHFpT3ZqSEx3UUEwZFZ1RlpHdlFkb0pZWkFuR0FsdnBuU1NuOXRVMERMMFZkbklSdGRlWUQwX2FrT2FfZlpUcWxhSTc3amJMajZabklidkxHS0JnYWZFTjdUd0J2eHJzTXJ0YVFLVkIzYm1qQg?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "How Ukraine Is Fighting Russia Around the World",
-      "publisher": "The New York Times",
-      "date": "2026-12-27T10:00:59.000Z",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjY5YWl2UXNUWmc5Tzhkb19LM3k2QmF3TEc4ZmpYTWFBeVl3SWF4REZNRjk0OEJTTkp5T3hvdHV3MXNhVUlTUDNWbXA0enhwN1U1bFpYY3VMV1BjNFAyX2gwYU5uNFhRMGxkVDNJc2hqSWNHQzVsVGV0cTFSajBJVm5pcw?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Finland contacts Russia over missile 'incident' that violated its airspace",
+      "headline": "Putin speaks of trust in Trump and ‘chemistry’ between them",
       "publisher": "The New Voice of Ukraine",
-      "date": "2026-12-27T09:58:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGVzZHB5ZnROSzZINkJHelcyNTNnNEVlV09SWjRhTHFrNTZZZ0pkamFhWjRoUzNBMWRvWVBMZVlWSGxuYVlkQXlXWFU3UlhLbkdscENCWkRnQUJfMnlkdDRPODM4TkJIZ09GYlg0aHNNblB0cm5vRUc2S21EZUU3OE5oWG9ZdHFfd2ZfSFR3STBHbER5Y2FxRzJRa1Axd0VMQnI4dXpzTdIBowFBVV95cUxPR3dBUm9xNVFQdEhDQUFfMmc3ZTBTdmFiTHNnYzdySlZwS1pGb1NYNEI3aXdDYldHQTlLQUt5ZGc5SVpwNzdBTjVjLWtSMTJ6b2VLQ1BTOWhkYnJtRUgtWFUwV3pJcm5CQ3RDSmdiUWgwb1o1dGpkOXFPUzV1TWZBN056MUtrMUFaNXF1MEFYbTlaNU5pNFUzX21zN1BxUmVNenlv?oc=5",
+      "date": "2026-12-27T17:23:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT2tSR3FoYmRDUVhzZ2VaczFnRElMTkt6ZWUzMEwwa3ZYR3dVVVQ0THVsdTBlLWkza25fYjdtWm9CN3FrNlhWZDZlOENubUVfSHBUT0EwR3pWeXMxbmRBYURlMzBRVElSNlQ5Sy0ycUdLMVVTSEdUSjl6WEZLQU9qaEJKY2ZZa2RyengxbzFJMTBtSkpQRXI1V1dLSDRUOHpRUmJxRVFHYmRXQnYzOVhiSXZLNWlUdXPSAbMBQVVfeXFMTkJpdTluTEZFd0ZnQkFIZExlQWFzTW01bDMtTlNJbzdScmZpUmh5N2U4dlQtcXZ2eklhZmV6UGFqeVBvcTI4UU1ST1Yxb2hBUElUaDd3M1k1d05oTW5IT3MxRWk2XzhUVVBJTFkyTnA5b2d3UmlfakFzVzI0X0Z1MlBRMnZBc0VhdVpIYnZ6Wnp1ZVd1QVM5ay05UVlSUTAtdHV4ckh0U19jajdWMFRVM3EyMlk?oc=5",
       "summary": ""
     },
     {
-      "headline": "‘Massive strike’: Zelensky warns of New Year attack",
-      "publisher": "Herald Sun",
-      "date": "2026-12-27T09:52:23.000Z",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOb2llb2hDSDgzaC1KUEE4OFlhRlV0cEd0UkZFam5RSXR6S04wMk1EOU50dUFKcENTWlpxTUc3eDc4VjdxbTRTQ05qMG5jb2Z0b2pFalp3QjVXYTN3LW9JTjgtN3dPSkVrcUZuUTVwRlA5aTh5RUZnWUduTGw4U3Fsc3hrbVBVVjgwN3d4VXpubnJtUWJwcU53S0dmRGpvYW1oRkNUZkN1X2M0c2Z1RGxiaVJpMkNFNWJGYVVHbnFraFlHVUVMdUtMRFIwa1dMa3pKd3pMbTNMWWg2OVBGZXpCb3N1M0wxenJCX3M1WnBIVE5UemtrdGV0Q1RDbmV6dEl4dldkOFJR?oc=5",
+      "headline": "Ukrainian Units in Syria Hit Russian Bases as Assad Fell, NYT Says",
+      "publisher": "ClashReport",
+      "date": "2026-12-27T17:12:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYWNJTHNpQjd0d3lmdVdkdEM1UkpFNWpoZ3hMUHdoaTk1Rm95NmpDaDdmT04xTUxlaV9ZVzFlckF4aEp5VmdlZ2FsenhpX3FYNndFTVVxSVlXaGo2d2gxTWNCdXNkdXpCZ2JyT09LRHU2bnk0dDN3OWt0alE1UWZkeEpyeDZ3aHVvZFFhQ1BDNEloWks0LVY1WjBpMUZla25HLVVRLTlkMkI1SHpUSEhFUGdLelRGV2lhZWhTdTNZRGgzeXp4?oc=5",
       "summary": ""
     },
     {
-      "headline": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-      "publisher": "The Independent",
-      "date": "2026-12-27T09:50:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLS1keHNpOVR5STB5c0o2WEZOUmZxeFNjdXo4UG5jNExGSVJick5HamtKdTJyVUlzQVVGMEZSZE9LMW9IZ191UTUydjFfd1Y1azhBRXJWdUZBRUNTeXhwb3h6R1dFLXh0LW9ReE5SMmVEVmprYWdVUXdLdXpGWmJvcjRZUXEzcmNqcWc?oc=5",
+      "headline": "Russian strikes kill 12 in Ukraine, damage homes and Red Cross warehouse",
+      "publisher": "The Times of India",
+      "date": "2026-12-27T17:11:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONktWSkdqTkhQZG5SY29OanNNZjB1QUVBUVNTOHBjUVN4TFRhOTdhSG1VLUZxaEtPTWh1SjVRZkZlcnRaVzBiX1ZUMGVaMnIyS0stUEpVWVQ4S2MweWFWclpodEVKU21NZ2hiaUwwbVAzY1VBOHhIUnp5cVlRWVR3QzFydDFDNlpLUFlpdmllOUVOYmx1OENtYVhveXFqT0V0cEJlbXVRTFpwblRsVGxHaUoyak9lbFFCa1FHNWVrSFJDYlBRd0tmem1lU1ExOXNxLUpCa1d2QTB6NW5nbFJz0gHkAUFVX3lxTE9rMmxkQUItYkFwbjJVYzV4aVp1X1RJMEY5R0xoTk04b0dBS0lDUVF1YmtSRnA2X19TNTh4MnI2NVpiUW9NVzJINF9GdjJpR3docHBhQUZVNmNLZDh4UmhMZUs0b1pUWkJBelFrYUliZkJxSVFwYy1YUlZWRlFlZnZrWUZBS2R6aDk0M1VtaWhDckx5eTM2UkxnT2c2Z0VEWjltNDd2aWdHOXNJblp6YXFlaGlqcm11OGZmbHpackwyLUFrcDM3aVFyUWhvLUdza0Uzb1EtYm1PR252TnNCaTVYUXo5MQ?oc=5",
       "summary": ""
     },
     {
-      "headline": "Ukraine-Russia war latest: Putin preparing ‘massive’ attacks before ceasefire, Zelensky warns",
-      "publisher": "Yahoo News New Zealand",
-      "date": "2026-12-27T09:46:09.000Z",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQWpndC1RNTNNQlJpWDJrVUJ3NjI5bjZodE9UdXNPN1NwMl9WS0FpMjhsUTVHcC03cExobmVMclI4LS1LUnhSV0hsTmF3blc5ek12ZXhUQTBPZU1fbENjMGRyWkFkZUpjYmhieE96eUhBV3BJV1RtLWo3eTVCSThQRA?oc=5",
+      "headline": "Russian daytime strike on Kyiv kills one",
+      "publisher": "ABS-CBN",
+      "date": "2026-12-27T17:06:34.000Z",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFowVkFSTFhZckl6U0g5SnhHcU1yaFpnX1FmN21sM0VidTZRMm9ZY19jSHRMVi01RmxQb0diQVVyMUVucWV4MXZJMnNXWVFsY09PcHlkWHhwd2Zrek9YbGNoUGVBRGJTRWFWWXZCTHVFNUZITS1LNng3akF2WkdoX2VNbS1jTnd5Ul9yMkF5cEUtSnhwd2c?oc=5",
       "summary": ""
     },
     {
-      "headline": "Russia Launches 229 Drones as Strikes Kill Civilians, Leave Ukrainian Cities Without Power",
-      "publisher": "Kyiv Post",
-      "date": "2026-12-27T09:35:15.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCSGNuVXhhYlRDcEg1UUJ3blZ3MG40NlZzaUhNWnRrNFNiOWNxaG5yTnVVVkVLdXFsQlR4UnNMR3FOUkoxdHBwR0lqZw?oc=5",
+      "headline": "Ukraine hits Russian missile parts plant using only domestic missiles for first time, Zelenskiy says",
+      "publisher": "Goa Chronicle",
+      "date": "2026-12-27T17:02:25.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObEFPX0ZVUFdtLWxjc3FWak9KdDVHcnpYdTZreXYycGF6X0lOVGpGbUo2a3YwMU9OY1VwN05IYktQQXJpNHhYWEJDdzFoSUNNZlMydUpZUUNUYjdVNVJpYXVPZnpqek9jTVhsNTZTR1doRFZCbnBCRHlsNFk1aXk0Q1JRVmU3YTdVMkl1N1lSX2xIRG42TUlpQWdoYWFLd1ZSRWxQTFhEd0dXVFMyQW0tdXg2UUJ2NWJLdXdORUhxdW1xQjg?oc=5",
       "summary": ""
     },
     {
-      "headline": "Ukraine’s new ballistic missile makes another combat appearance",
-      "publisher": "TVP World",
-      "date": "2026-12-27T09:35:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORmJSM1ZCN1RjMGM2Q19Rc191b0QtU3oyaFNnbm5UeW44eEdBaE5iSzdFOTJ3S3R1NFRzeldLY3Y0dk15dW5wWEFDX0pIY05QUU1iRTdQZlFheUZ1YWhud2JHWTJQaWctX2VEb3djWTN6OFdTSURqZkRjYzVScHRPSlBEcHplLXFMX053NmhXN0F4RjltY0dfc0diUVA?oc=5",
+      "headline": "Russia War Dead: 300,131 Named Deaths vs. Estimated Toll of 720,000",
+      "publisher": "ClashReport",
+      "date": "2026-12-27T17:02:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLXE2aWJQeUJuNnZTU2QzT2RMYTNZTTg2RVB4Q3pQRVhLWDI5VW5zbDdUSGpPNVpUUkVJcHBEY0dXNjFqcEFYN1JkeEc0bTltVDh6TDR4dGJ3QU0waUFKZDgxZHM4dWZwZExIV0pHNERmeXNmNFJNcVJ5X2NfTGo2MlJSUDlMTnJadTMtU2tNQ3NkeTB6cUkycUdjbGdMRzZfMC1ZdEVrQTdqRlJmMjdLWE5Vd21ySk5feTlTNFBrT1o2X2s?oc=5",
       "summary": ""
     },
     {
-      "headline": "Russia attacks Ukraine’s Zaporizhzhia after Christmas truce | Ukraine war | Videos",
-      "publisher": "Hindustan Times",
-      "date": "2026-12-27T09:34:29.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOEgtU2RDVWpwaEdaczRBS2ZvWklVWUVtN1dDbDFCY3FGRTAxZERrbG0wdU80VElkNVRXaW9HRzMxX3lwSTBwMjI2MlczMC1qMHFIWTktWmFlY1ZKanZmLVVNTTVwNWYwWnJ0VkhEaVBmaWwxUzV4eUVCNTNQUjU5Z0lyeDB5VFBTNVVsM2dJbnc0aFVvbWQ4QVZoVDhqOUU3ZHVfUDVLUVByTHpScy1CVzE3RUc0SzZfeGpmYUFkZTJmazJDUkJNNlJB0gHPAUFVX3lxTE9mVWNHVUpQLTNaUG5OcURaY1puZ3Q5YmFaNTZadHJvZTdwMlZkekJjaTRaWG85enhEeWtTcTdBbGRuWkxKTmRPQzFTT0FEOWE3TGdkeFdMbXp4WXFtQnFPMmNhd2k3bFUxYUk0SUNSQVZfclV2clZVUjhmQ1hFVFd2R3VmZjN6T1JOX1JCTzVzcDVQSzVqbnEzUkN0ZjhKdl9mVUg5YjlhUG15ZTdQcm9mRFZsUGU0LS00cUx1SVJxRlBfdFF4VWFFZVFla09TQQ?oc=5",
+      "headline": "Russia Could Influence US Guarantees for Ukraine: Filippenko Explained What Lies Behind Kushner's Demands",
+      "publisher": "24 Канал",
+      "date": "2026-12-27T17:01:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUFFMeHNfWkRtZWRxUkUxWm9ZQm1uRFdVOENqR285M09pdzlnODNxVUhaLW1qaXNlUFZZbzBxNmJqbzhDbVp6VTZBWDlaMTFnR0NvWFhGZFhRWlUxY3FLbzlpaDNybS1RdHJBSHZ5eUZMNjFyeGx2NUlCc0U4Um5EZHZEVkxlSHVOZWZ6WFdBWktiUdIBlwFBVV95cUxNckd6SnZpQzRkbTE0dFNBWENPQVp6UjNlalQ3RzhfS0p2SXVJVEhfN2RtTUdrX0FvWGphRTR5VDB1eC1aejFqLVNiSU1FSkVDN1FFQXdiV2VVdTd3SlozTGxBb00yMnJQdjR3VGFYY2w1eHJWc3hjRzZkZEdEUGhTamprYmVCTGw3WW4yeklaYl92MjlxeHBn?oc=5",
       "summary": ""
     },
     {
-      "headline": "We are clear and unequivocal that Russia must get out of Ukrain – Burnham",
-      "publisher": "LIGA.net",
-      "date": "2026-12-27T09:33:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPazEzZTgtbHZDai1UYmdhenNuMk9lbWtsVGtXZWdrWFZKN3U2VldwX3hZd0dGTW5yS2ctd1N1VDdJcW8tT2NBUmM3NGpXQU1jUGhUU3Ixa21vODc2cU5mX3phSE1sWlExcWh2Yk1sSkZBSEtfekgzWkNKY3FuWGdzaHVqU0RlMEROTnR4bjRZLWZ4TWJmdmdZV09jUHA5Qm9xOEZpY2I4OTNZYzVwMWtR0gG0AUFVX3lxTE4tcnYxNzU3dWVyMzdzdXRVVGtBV0hTSUxBazJ5TnlJWUNpbXJEYkVrVnY2bkt0X3AxYWxVVW5BOWVYMHFKU1Z0cldpQkJPWTQtcG5fRXR4WUYtb0hhak1aZFhmOW1HYUFvbEN5X1JBUDJ2SlI1TjB6NVAwTXY5Z1FqQ0VlXzlTaXRtcEhyZTRILVBuRjdtc0JVbVJ3ak91S2xHQmlJRDB6MEs4UzBSYnFwWkprUg?oc=5",
+      "headline": "Russian Drone Entered Poland Carrying Warhead: Officials",
+      "publisher": "Newsweek",
+      "date": "2026-12-27T16:58:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOURyUVBCLVRRWmI5U2xpMkNyUmdheTJzWG9fOUR4ckhyYzNKS2FZdl8yNmtKUXlhR0x2VkVyQXd1R2YxbWlscHYwcHdYMTNQZDY0T195QTZLMTZzYldoNnlFSkl4cmhWbXlWdUNWVF9QYUppSl9jcW1IcFViajZMZkRrZVdBSnF0dVNMRFdHUlBqbFk?oc=5",
       "summary": ""
     },
     {
-      "headline": "Ukraine Strikes the Factory Behind Russia’s Iskanders With Its Own FP-7 Ballistic Missile",
+      "headline": "Will Serbia’s New Government Take On Russia?",
+      "publisher": "The New York Times",
+      "date": "2026-12-27T16:54:42.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVzN3T1B6MkZBSXh5REZEdTZ6eWRla3BZS2J4S0N4VVlJaXdCTHc0djdtTWFMLWJnLTlnOUJWRFRKVkpXbmRNbTNsemw2WmpyQktLN2JmWGVaZWkxNE1GS1AxOGxreE1BTDN2cnZ2V0VCZmstQmU4TjlVTElUNG5xQWVURHFrOVl6QmNPMDhn?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Russian attacks kill 12 in Ukraine as European nations report drone crashes",
+      "publisher": "South China Morning Post",
+      "date": "2026-12-27T16:50:39.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNE1Lc1FrRmIyZ1BmZ1Q1VjdDQXNHb01WWjJBVWxWQU9mZ0NqaDMzMTFMMk9HazFxRVhiR1h5Wm15cEtkVU52WjBxZGFRaUVhZ1JoYTBrb0JqS01wUXlDenhEMjRLT2k1V21YU2tLZjlOaFR5RHlpbGJuQWNMZWRISVJ3VHNqd1R1OVlJVC13TjVYeTRYNmhaN0todW5qRmxRdm1GZU9HemJ4M3h5eUtTWC1BYTVyQzg1NUJDeXBCODE0M3hYdmM2VF9xUzVpZjh1T0RjcVljSnFxYlJKMV9UNlVubk1kWFHSAecBQVVfeXFMUF9wVVF5VDI1Z2MxU2ZKeV9nYTVYY0lZVVF6RnRKbGp4WmMzTW5TazZmWnAtSHhvY2dHNVN1X2Jud1RKS1FfTjB3cWNwa0FCNUpOeVdJMkwzLVVHWC1TLXRPNE40eEd1SktwNHRHcC1TSTJIUzJvWDJLQnQ5QUNVNFNXNl9GQkRqY2ZkdklQT2R1TU5nQUEyYzNsczNHTkVNZDhRQW5vZXdwLXpMMl9NUTFuOC1RT1N4OF9QYUpDZXhzQTZPdUFmUExtdzM2YUpzdjJjM0VMZTJWMDIxeVdOY1drUG9mcU9r?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+      "publisher": "Al Jazeera",
+      "date": "2026-12-27T16:45:09.000Z",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbWs5V1pKN3BtX0p0VkR6b0I1dU9yQkh5QTdzel85UjhlSEwwM3oyc0hnRFpnbXJmNWw4eFI2Skxsa3dJYWtmQmN4dnAtYmM4a284eXkyckctM1dWRVdzalUtQUZ6a3BxbGszRnEwMG1JRkNTLUEyWndaZEhmaFh3ajJJbU5ZaXUzZ2hfUkk4eGs0SHloLUNDS01oYmgydVRuZ2xfZWdmZ1p1Y0RwbkHSAbMBQVVfeXFMTV8xXzR5QVFrejFrTFVid2xqdE1yUk1qbFFpMlFhSnRwemV3ZkNrOWg1ZmR6cXF4ejBOZmFsVzZXQ3RsVVdRMF9xcFRMdGFVNjc4cFBCcmV1TjVFNkdYbmtIdjZCTERvY3hoaTdscnltU2xJbmszdzhOYUZzbVJtM3N2SEczVHh6ZW5ldjlqMndQNFk0WmNnNkdOaVpVeDBzOXlPRjNBeWJjcHdvdFdhLXVvam8?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Russian attacks kill at least 12 across Ukraine",
+      "publisher": "Al Jazeera",
+      "date": "2026-12-27T16:38:08.000Z",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekF1NlFTeGNuaGJnWi1wU0VoOWRMMWRUZEhQakJXVThZa2VMU1lHTEpTRFBQczczNDdxUHNYMjR5cVdIWHRTWWc3bmNRRUpjLThzbGtsWUM4TnRGZDBabVVvblhZYWloZkN5RXA1dVVIbWxTZldwZ2ZJcmdPLTBUSHotYkhEZ2JoTXhlOVpqRUtKMTTSAZgBQVVfeXFMUFlRdGFhd2xlbGgzemZVMzZqVkM3TWNGMDBvenFDd1d0Zk9XbVJpZm5nb1drbHN5ZFg2UmFVeGoxNjdfVV9nS3FqMjJ6NDVBakxEeXRUemZjX1BWQjNjWXdwUjFGUlhEbFB5Y1ZNMnc1OW1DU1BXaW02YzdkYWNTTDBWYWhfeDlZeWVJVmpxeExUTFBmVUhzZmw?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
+      "publisher": "The Kyiv Independent",
+      "date": "2026-12-27T16:34:37.000Z",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYW9lcVlMb00zcjh0MXlRTDZUUG03NExQZG54bzRidC15T2FxSVZ1MUNTVmdZa3dEUnRyRkZtMDRxMEQ4YWFrWWlWQW9jNDVRaGU1TG9VZHoxX2EzZGM0NmI1Z3RhYlYwbjNIWGhfeHpuVElSNVBuc0xvTGZYbFJCaVBXcWdzZFJySzdaTk1PcEpGUFNhZGRURTlXa1lxTXc2eDJfVWdCZnEyVm8wc3MxNloxbjc3Qm8tX0FnZFdKVmV1cWpUX0dB?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Fico blames Europe for prolonging Russia's war against Ukraine",
+      "publisher": "RBC-Ukraine",
+      "date": "2026-12-27T16:32:14.000Z",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkNuZkVZSm96Y3M3bmdJZ21mcFY0TW41bVVjbGV5SHEwaDBfUkpLRWtRM2xEZV9xV1FtbXdVZnR5SEZkYmQyUXA2TVBjUkJUMGhhOHJzY25mZER4YUJrei1mSGNvbmFhSUJMN0NOamFwZm9RWTVLaVRSTk1WVGxRWmpxdjFjbE9WTUhDVTRudU9Edw?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Poland Issues Second Air Alert as Russia Attacks Western Ukraine",
+      "publisher": "ClashReport",
+      "date": "2026-12-27T16:30:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYnpkUGFKdDFtN0lPaHRKX1NOREt5RlhHOTZ3WTliWXJnSWEwTmM2Y2hHRXFodW1iN2ZmcV93UHZxS2ZzUFBBQm5qQnFvbEltaXhzWjJwcFpQM0RHLVNxXzhpSzdheE40RTZQMlM2UVRrYnUzN0dQQ1FOa0dvTVVZd3lVanpPX2dIc2pDUHBPeUZYODhDb2p2OE1QM2VUQ3BJa2dLZERLXzhrZ1AzODNSNmZNaFdGNWlUZGpoc1FwNEY?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Russia Renews Nationwide Attacks After Christmas Ceasefire, Killing Civilians, Including Pregnant Woman",
       "publisher": "UNITED24 Media",
-      "date": "2026-12-27T09:28:31.000Z",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZEVNQTR6bVV5TUFPYWF0cGFWamR1N1JXNFFBeUhzOEFXX2FibWktdzNjQU5SRHdHdEItMm1MM1VELS10TU8zUzZmYkJBUzJ4TUZaWDZuRndBam15LWhHOTNJaHBoZTNYdll2MUJCbHlDNUVnTnlzVndta3JwZlVlR1JIVzdlRi1FUVFjRFB5UFh4cEFPV0tIVWZIT05sRUtyMjJwNklyQTRzMVM2bHhuM3JKdUZwTUNVZHZHUWpVNVpoZUc5ZXNrSFktaHVQajFn?oc=5",
+      "date": "2026-12-27T16:17:57.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWE5xZV93VVNhZV9CWF92WVNMRHQyMEFkTGtPa1dUU1dVS2o3R2tfNXdIbmNWemR0OFNuRXZaa3FHTVdUQXNuOE5FZXMtNXZpRVpFc3UzazBlQlhnSlJseXJ3dTJ6UXJ0c1BjWnhGSTlaUkRWZDFxUFY0d1hHbTZDYmVZZHdUTi1hRTJNNnpiQzBKTVQxaTlhS3FRRVBtN09qS2g3dllvUHlPekZsYXRWS0tZY3FRY2pTSFJSMjlOZ2ZidjVfNU5tV3VEMUVackYxN2xqdkt4ZVFqMzFpa1VncUxB?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Burnham Urges Europe to Unlock £223bn in Frozen Russian Assets",
+      "publisher": "ClashReport",
+      "date": "2026-12-27T16:17:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUkotQmE3U2ZJVjU4ZkRBRHBJUTctQkFDbm1aQnFWbmpkUUFaVThud1lKNlFid1lZT1FjYU1fYlRXaEl6V0RBV1dyOHpOU3gwWm05QncxQ201V2d4aG55Q0w0MjIxU1ctTWFlMjZuRkJIellQSDl3R1lxUHJWbkdwck51VThUbTk2QTkzM0trMTRqQ1RGZUVCZG9OSkFtdHpvOEQ0WUV4TEhtUkRMSVA2MTVIelNQVUxCVFhr?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Zelensky: Ukraine Uses 4 Homegrown Missile Types in First Strike on Russian Military Plant",
+      "publisher": "Kyiv Post",
+      "date": "2026-12-27T16:01:44.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mcDV1ejJSU2NDeUhVc2NOZm01RjBsYVc4OTJwVlJUalRxY3IybDQ1SmVBT05sb1diVkRCTHFieUU2OEFyc1ZvdTRaZw?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Russian Foreign Ministry makes new demand to Trump administration regarding Ukraine",
+      "publisher": "ukranews",
+      "date": "2026-12-27T15:43:32.000Z",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbm1PWVpBZEZ2bkZKc2k5ZU1JRlJyZTRhUXFObGFGS1kxcFhldnNuMmltRVZoSnBycDRfV3BubUROb05jQkFUUVFZRUxCY2RHWTFlUndLVU9URnFvZ2s4eXpqdzA4UVEtM21wQWR6cjh1WS1fX0tmR040QUhrUlM5Ym9rWFJYamt3cUswTWZfT2lkM0hkZnl4cDBmb1AwWTFkVl9ZRVB4VWs0eGZsNHUxYm1QVDJMMk9UZDViSlphb2d1V2xrcm9mMWJzWGp4QdIB0wFBVV95cUxQOWlxUjJzTjlnTjVsLWpSYzlWU1AtcU5CWWtnOEllN042QmcwdzM4ZzhHMVl1UWxvU1lORXVib2NsbGZ2TzFseEh5X1ZiQk9BUUE5dWlVb2ZyalhpRjdkSHJTOFRuS1MtQ3cyZnFxNVdKSVlfbEhfWEEwVW4xTjlOaGpOLTN0X1p1LWNuQ3dhTVVDNTM2ZmNHNVdxelZUVkZGcDNCMm8wUHFPYnIzWTNSVmxDUDZ0ZnI1NXNWemtZLWhVLVhiZG5oSlI3WVFwbTdKZURz?oc=5",
       "summary": ""
     }
   ]
