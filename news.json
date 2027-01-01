@@ -1,147 +1,147 @@
 {
-  "generatedAt": "2027-01-01T09:30:16.432Z",
+  "generatedAt": "2027-01-01T17:59:36.173Z",
   "source": "https://news.google.com/rss/search?q=ukraine+russia+war+when:1d&hl=en-US&gl=US&ceid=US:en",
   "windowHours": 24,
   "count": 20,
   "items": [
     {
-      "headline": "Six civilians killed as Russia breaches New Year ceasefire nearly 6,000 times",
+      "headline": "Latest news on the war in Ukraine. Zelensky: ‘The Russians are losing 50,000 men a month’. Kyiv reports breaches of the New Year’s truce",
+      "publisher": "Il Sole 24 ORE",
+      "date": "2027-01-01T17:56:11.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjlBOWd0aHFDWmM3TjI3VHNBS0dDQ2tHVlByeVB0R0o4dWZXMU4wSDV6NGZ5Zk5HS0dKNy1zbndBT1d3dmkzU1drQk9WVVZ5RWIxRjNDMHdGeTJ6aGdLWE0wZVQ1aUt5LTduTG9XMWN1Vkk1bjJickZWSEEzU05tTlBiMVRhd3VQMUo4OFR2TnVzN01xQk9neU9saWdLMzV3M29MWlZReW53dw?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Russian and Ukrainian prisoners of war regain their freedom through negotiations in Abu Dhabi",
+      "publisher": "Atalayar",
+      "date": "2027-01-01T17:48:20.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR0JHYXJzTGUzR2lLMVFyb3VqSlZiMVJsWElueU5xV1NCek82Q1JodmJxR2VLS3dsaUxDY2lXQU9YdlRiLXZtLS1UWkhyNnM3RjcxYjVfYlhzS09xRVo4NkVxYnNGcVEzT0FUczB6YkJvQk1TRGNaZ0VweU1WZmxkcXVJenpzbUFjQXFiSXZ3X015R2paeGI1ZHBqV2MwTGRQUkJCZzRFUUYzdUlDcU96NldjRUZ4ME1zc0JOZXJfTHFxZ2J6SUxjb0dRLTBXelh6TFV4Ny1hOE1IWjlkUHVucHk5OVN4M0J1dFFzSQ?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+      "publisher": "CBC",
+      "date": "2027-01-01T17:14:34.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNlV6dkRQMVg0enJvWXAyM1M3dm9FelBYVXMtU1AwU21ZVnRRSjhvdk5SMzN2a3BSWE9rdjVHTW1NWDFJMkprOWd3YVQwN2Z0VU9tQ252ME9GVm5rS1JzU1hqVkhGellyNkN0QTM0dElld2o5YkQ4QlZWYzVaSnhrYUtMeV93TFB3aUE?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Finland’s Stubb sees no quick end to Russia’s war in Ukraine but pledges continued support for Kyiv",
       "publisher": "The New Voice of Ukraine",
-      "date": "2027-01-01T09:25:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeU93WlJKSDBYbm9aSkJkNnBIYjlIcXZuZXRHVzRka1dHRWdNUHQ3aVRvSGp4cVhETm40NWY1ZXdPSEd4OEJnNWdiRVNHM29qbFJrSkZncERVYzZMVXdESGtIU3FnWE1uZnl0S1RYSWUtNlpEbVh2dHJ5YmE0NWRES0N1WG9RdXdSMXFhbjdHcWFpSjdEeTlpbHJNMDJ0cWI1emd2WkNmaUxNcTVnaWxqXzVaS1g4Y1BLRnQ0LWE4UTVLWmU0NFRhMGRDXzZ5Z9IBwwFBVV95cUxObUt2WHZ5MFQ0dFkxQzNmRjF1WjJ6MlJDR25zeEJ1MmdLSUN5MVVRLTdkYzMyMEhqYnZ0M0FON3VVWlBiUDViemJ5NDdkbkVxSnJsNU9SZ2xaM1BialJTNXkxYldiVVVJUTZvemZreHVyVW94cGdacDdOMUx5WWRHSUlqdmc0NFJPUHV4a0NIWGZoRVVUaFdSbEFpZFU5bEJtaEJ3Mi1kS0tRQjFSTXV3dFlaTzZiOWdERnFGelUxZElFVmM?oc=5",
+      "date": "2027-01-01T17:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYU9EVGZ5TVZlaE5pNmJoVHlvN29SSW1sYkV4YnEydTRTMENOWkRqNTFqckZhR2lIbjVyNUp5UWctZUpINDNDOUV0akd4a094ODdtdU1sTVE0ejRNSUl2V0VQck9GdG5zbHJRRUk5R214bmlGdjEtV0Y0ZUJDaVg4eE1FcVllSnprNFB4QWFhOElLZnJEUEltZk1lN2tnZjlTai1Uelh30gGiAUFVX3lxTE9PdkNKSW5GX1pQaXZBemY1ekRlWEpEaVJRTkc0ZUo2eE1laDI2Y3Z2YmFmOE0wNzNXQXFiejZlSFhqTlJodEJNOXJSLXhGMDNSMGl2M0NBbUI0VXJFOWVjcnJud0lVR2EzYUhDcXhXSWRrNkRHSmNyUDNSOXU4WXZtUWt1clF0VGpJdzBQbFhMYzdxdVp2MVhOa3ppVXZmb2FvQQ?oc=5",
       "summary": ""
     },
     {
-      "headline": "Russia-Ukraine New Year truce appears to hold",
-      "publisher": "RTE.ie",
-      "date": "2027-01-01T08:49:48.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VWVhvQ051eHlnUEg2VlV1MlRQdUNZMkZ5U2kwLTJ0aTB3bzI5MnRrTk1IaGhzajdTWlNxUnllNW9mQnYwQzZNYUZ3T0JhYmZEekhpeGcxRjRmdDVqVXRHSXNYMnhneU9V?oc=5",
+      "headline": "Ukraine and Russia allege ceasefire violations with tense truce under pressure",
+      "publisher": "The Independent",
+      "date": "2027-01-01T16:51:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXJaSmVlNHk2d0JWRXhCbVVfWmtKVzg1MjVaNDY5NmxxNU1fYVNGWExDQ0lJVTF3a2lrWjFLVkJxV0dNR3MxcTloTzlZaEFRNm5LQ05ZdHJqbkwyRHBxSDZOUEt5TFpBMmt0NzFNUXhXaTJOcHlrUnNIS29xNjlnMEd6M0xOWDhOVUt4NHd5MXpSV2lPeTJaYjV3YVFrZlhGT0s1Tw?oc=5",
       "summary": ""
     },
     {
-      "headline": "Pentagon: China helps Russia sustain war against Ukraine with critical military components",
+      "headline": "Russia loses over 50,000 troops monthly while mobilizing over 40,000 – Zelenskyy",
       "publisher": "The New Voice of Ukraine",
-      "date": "2027-01-01T08:44:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSmtnc0J0dnRlNDU1Q05pQmplT2kzUjdjUms1VUk1emhqLW91ZjZpamhsTTlsbnFHTDVTano4blVlU3JNTkFnM1YyNTYxUTA0TmJnaXJSWUYyY3NoZVB2OV9pUXZVcVZFWDdZaF9vRnYzSjZWSExWSExaVUtCT2UtTk9pa01MSktHX0d6R29YeS1wLVNURzNOMU1LOVEybjFzOFI2d2JReXI2SE9EZFHSAaMBQVVfeXFMUEhJanRFNko5UDg0SHJnelNBQXFNX0tSbDdpUnNrOUN2ZnI0aVhTT2I1SThxWkZCUjMwMXVzSjU0Y0VnS1dJalUwaVhteTNMMVFBbHpvVHZTWDdTZTY3SjZDTzJpODhYc1diRHBUZVNMVjR1VXNBcWk0SjdjQll0SGpWc21IemtoSmRaeVRpb1FaMnpvRFAyTGw1VTdNM1VzR2pEVQ?oc=5",
+      "date": "2027-01-01T16:27:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUVBsVkJaVDBySkRjMlZNNllCWnBXN29HRjNwb0hFelVob055VG4wdEpmY0dxVTFabm5tNHh3akhFQXdwb2V0YjJCU24tU1B4MTBBUjJCVHFrbUJ4cEQySXBhdUJtZGhZYkthTTBCS1BqZzF3NU91MjNSVmZVNHVfNWFvb3E4V0JBaDNHbDdIYURfeVJPVmtUUDN2RHZnVzdP0gGcAUFVX3lxTFA5bXd1VGpBTjRRMEU5Rm9IUEp6b3hBTGFRRHhQeThxOFl0T19hYU84bnptN25Lc2VlMVBEOW5QTmI2X0pZNkhabVNLZkUyc3ZPSXF4WEFsTXZVUHNJUXVmRFBoaGhveDhmSXFFTW1HSVM4Yl9HZTk2eGdwMUZNM2tfa0pHeXd4MFE0SW9ZakpoSVhGT0RYSnItNnpTVw?oc=5",
       "summary": ""
     },
     {
-      "headline": "Russia and Ukraine exchange 1,400 prisoners of war",
-      "publisher": "OnlineKhabar English News",
-      "date": "2027-01-01T08:33:37.000Z",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVEh1WEdIcENLUmpxcU55MmxvTWp0TnRvQl9GSTN6VWUxODJaNTMtejMwV1FlOGFvb0pndk90WmtvME9MUVRTUUo2blJrbjkwbDhDUTgzTkx0akFXVy1JTmhUcDlTNnhReElwVXJiRV91UDFEQWhlX1RqeE9RUGNYNXVBLWQxbWtSR1pNajBEX0M?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "'Escape From Reality': Ukrainians Find Strength, Hope In Books As Russia's War Continues To Rage",
-      "publisher": "Radio Free Europe/Radio Liberty",
-      "date": "2027-01-01T08:28:21.000Z",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1janFrWkQtZ2MxRWlzY0hzY0U5TGl2N2VtM1pVb2tRbTVQY0tNQmdaQzNyVDhLcEZqamZwVmZ0NEtfbjFUajBPZ3dWb2NLa0kzdkxwdHZtZ01kMFdvcm0yVnloY0Ffa29RcllTRmcydXI0aEh6QXJDQWlSNXhqQdIBgAFBVV95cUxQUFhWak9pVTJ6eFZacEdGU0FmSml1QU5XQXhmTnp2VVdCZXhraDF1Vlh2b1VfVnVIR2F5TVJBbkhYX1A3Q1hOTnF4LVZnMHdmSVZBcnFHWm9hRF82ejhZREpSSzg2dldfdW9VMFM4emlvNzNPZ3o1bE9vRXJvbUI4Yg?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Russia, Ukraine tread fragile ceasefire threshold",
-      "publisher": "Nepalnews.com",
-      "date": "2027-01-01T08:16:15.000Z",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeVkwYjBpYWl0d3pxN3lMSkg0QUNjcGxGcE1KWXd4TzJ3NWlRWTB4dTBKSldnT05yRGRJR3hHUFFxR0U3NjNFRUEtV2pVWTIzdnFfcDdkVFpjUzRJTElTa1pLbDFiWmdpNGVIbDBhQlZFTDNGREtaRHA2al9NQnNXVWtJeUY3cU5acmN6U04ycUJjVGY0MkdQZVVZaw?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Ukraine war frontline almost static in 2026, new ISW data shows",
-      "publisher": "Euronews.com",
-      "date": "2027-01-01T08:15:19.000Z",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd0RTRnNXMnBaMTdxZnlZNUZMb2JLY25ITkNhYkZuSWVuM3FLZmxDOFJsTld3Q1BZRkJ5eHpGUk4wQzJnOVBYUUJyNXpVdnA4ZS1xLUM4VFN1d3JvTDh3NXlIYWFHN1JOempjNmVWQlNaNjFERVpLbXc0Zmx2bkRoSVhOZlZQa1NGZmt6bDNpNC04NHdVMnRlMzJHWDdNbFJ0ajk2QmVlTl85d01QSmZxV1ZR?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Russia kills six in violation of ceasefire, Ukraine says",
-      "publisher": "TVP World",
-      "date": "2027-01-01T08:01:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcktVVm0tRkc4cU02VlRYb0RKeUJESDZWMGtFZUVKMnN4SzB6b3JBM0JBR29nRzlqYWM4bjBUNTdYUVpLdzVGT3pDWkJFeXNFZ28wVndrTExZVHdhblRtSVc0MkwzcmM4UWYtZTFOWmxqNDVEOGs0TU5PUFRGSjJvb250amxLOXg2UXFkNnRB?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
-      "publisher": "The Guardian",
-      "date": "2027-01-01T07:47:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONTFCbFhoX2tzeWxXRGJFODlGLVB5dzJMSlhFQnB4NHV3dmdMdHB4T1h2VkNLUmV4MWladVBXM0J5cTBkZkpNNGg4Qm1oN2tiMS05WkEzT0NpbDhJYVhoVHZrMG5VSnZ0eDBrQmNpSU84OHJGY3Z1NC1oS09UQjBQSUtXaGRSWDRzUUVNX28zSHliNVFoRnloeFh2NnZLSktCWENxQUFid2hOS2EzdWFoNGdvLU1rOVFGenlsbXVtOXVQWGRMWW9PR25n?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Russia, Ukraine swap 1,400 prisoners of war in Belarus",
-      "publisher": "chinadailyhk",
-      "date": "2027-01-01T07:40:38.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90cDFsY042Q1NoQmc1bHM5aVJPWThmUGFiQTVZdkJ1ZFdsaVdoX2N5TFdCZTRMYWd2NUFoNm14NHR1TUhzOVYtZDdyYlRIRk9nWHFVV0s2Zjk?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Daily Update: Russia Loses 759 Troops, 9 Artillery Systems and 816 Drones in One Day",
-      "publisher": "UNITED24 Media",
-      "date": "2027-01-01T07:31:23.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX3hNVEJneHphR054cktWXzhnZGZVZlFMZjZidm54VkgtSHlRemlKYTdGMU1kSzJ0WlNOQ2FQS3dnWTFRMjhNRU8tRWk0UWc4d3prMDFrRHM1clkxTm5DNU1UTkRHN2VtQ2cwNGhSUUxsR1ozS2pJeHFHT1R6MnN3Ty15NUp3SDJPUnZKOUZfS3dnVU1DNTFVX1NGZW5yWk9NdzBEeHdDZ01CZjFnNTlxZ1l4RGtvMW13WkpIVXduR1ZCaDI3b2JBVQ?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Russia and Ukraine enter 2-day New Year's ceasefire and swap hundreds more prisoners",
-      "publisher": "Idaho State Journal",
-      "date": "2027-01-01T07:13:17.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLUdzYS1oUHdQajFyRlA0UW5vTkt4UzMybDdxcGc0M2VjeFBhMnJzbDl1NlBFT1JDZ1luQVQ5R3ZSQ1B5dEZ1ZFE1OEFiaGxNT2hYakl3enJvMFp3RU4xRmdwZWxfOTJxbGdPXy1PYnEtbGRDZjdqSHJOVHlTV1NHemJOVWlEcEkyN3Y1YjIxbl8zdEk0SFZGWHROdm5WSnE2amFMMXB5YW9uWWFrV2xlVTBkYmJFbGNPemlmMlNYYXZZTlFBVGZpN1c0cG5jTFZ6RnphdUNlZFo2b0RMM0xjR0Z5WEJzY0lTbkdULXRFZ0d3Z0RkMk1BYVhtMjBPLWNvZGc?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Russia, Ukraine begin two-day New Year ceasefire, exchange 700 prisoners",
-      "publisher": "Al Arabiya English",
-      "date": "2027-01-01T07:01:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaURrY1FiVU5DYjBVRWctRUxnUGt0dWtOdzJuN1lyTXMxSVRUelczS0tvMDBxV05jeHJEZFoxeW5pMnRjR3Z1SzN5TUQwUVpJcU5tQU9vWXN1TERWcnc4V2RNTi1TUDVjWjA2clNvendfU05lQkxSOGNMT0JOdnpBMFRyMExMM01hUldacmlWelhYYjk4NzR1eGVwUk94RHVrcmZseGh5cmxrUi1nUlVrSFczbWZNeloxWVZySHpn0gHDAUFVX3lxTFBmMUQ3NWdDMUE0YzNBNDk3ak5oSldmbW5tUmVLekxwa0pfQlduSTBVR3Rhc1hNWWpBd2dpVEpkdjFfb1ZuUU9yRlI2akphaWNaSkpIZ3ZNeExPMWhPVnFtVGF4SUtnb2g1ME9HM2VLM0ZiWU8wQXF1X1JUZnVpSEZ4MFFrcEhWNU54c3MyMi1EdEZnaVFETXlGRHBHNXYyQkNtWjR2RWdSSl9IXzU4X19tNHdIMWNES3M3S042YTFyamNnRQ?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Trump says Russia, Ukraine to exchange 1,400 prisoners of war ahead of New Year",
-      "publisher": "Anadolu Ajansı",
-      "date": "2027-01-01T06:54:58.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNEw5b1EwOGhVckJUVnJULUM5QmtRd1N0RWY5QUtnQmRpNXM5dFJvMmJlckFzZmZRNGNXX2RFblZfUWlSTmJxakhZSlRFV3RKV2ZVVmNreW1wamJVMGVVaUJXcWxOdE5IQV83WnBwdGZaektvZzE1TFU4NzlGay1sRUJQYzdMMTBLMFZuNG96VlhndEk4YUYwQ1lONHNfbGpHV1lKd25xbVdnZWdkMVBobFNxSXBUblhRdEl0d2U0UjAtNUdQbTVyUmJn?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "‘3,404 Families Reunited’: Kushner Says More Ukraine-Russia Swaps Coming After War’s Largest Exchange",
-      "publisher": "Kyiv Post",
-      "date": "2027-01-01T06:54:11.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NTHp6SnZJZUdBSXc5ZkloX0o2dUFwRWNCZWpNb3RhWjlfZzIteVlkYVdfdVFqNzltM3NnLXItQ3p0cnBtcE5DY0xDNA?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
-      "publisher": "巴士的報",
-      "date": "2027-01-01T06:27:19.000Z",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOenlTdlo2cDU0bnhkWUtjdHU2bWw2dXJrMlduSklaM2d3WUlDUnZJb3V3MXU5d0dVa3dHQUhZZDRTeHBZV3g1U2paSlJZLURiX0tYOHVJdVhWNzFSalJ6XzJULWUxekhmMlVqekRhWFJ3alRIaHl5b3R0TkZuMTRnUFBiV1I2cmgtWnN3ZWx2ZWlCUTVVQkRHYnpJaXhaY0lTM0VJaXVpa3lQT1NxY05SMVFGb3dWZnNRLWtXVlZzcTVUOUotQTVUOHNXV3RiTWV0SFBv?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Russia’s war casualty toll in Ukraine up by 759 over past day",
-      "publisher": "Ukrinform",
-      "date": "2027-01-01T06:27:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcC04aDdPNmNjdFhsR01xWXl2cXdPQjBybWw2TUlvc0RvSWRLcVVpWWFjMUl6dm5jclEtRmpoNWo1Ujdhb204bHBhbDZCQzE1NjVRN2JOS2ZKanRlU011QjRhZTlwajJ4MXJmeXJwbnVQa0ZmYWtodTlXVXljWVdYWGxmUGxWSGM3S05iQm5DSzVhYWdCdmZCRjhDNWMtRUItMXZzZ3NTREpNWVpZd2hn0gG0AUFVX3lxTE56eDhWaC1keHJ5eVBCRnk1ZVBuR28wb1Bzbzg3SGhNa0s2eDNMazdSeF9TX0JfaDVaZFFyQXQzZ0I3MFhkaTl5S0t0S3BNV3dHZWJRMWV6U1B6bzE3c3E2b1NQNkhndGVKTGpzTzFyaUR6YV9vWlNIa0hURS1TZWxheUZ4UHFORWJyS0xHeXdYZmM5cjFPMmNGcE5INXhjYTY4NGwtMW9TLW9fV1V2bHhQODhqcA?oc=5",
-      "summary": ""
-    },
-    {
-      "headline": "Zelenskyy Urges Ukrainians to Resist Russia in New Year Address: 9 outlets compared",
+      "headline": "Russian Attacks Kill Six Civilians During New Year Truce, Ukraine’s General Staff Says: how 72 outlets framed it",
       "publisher": "NewsCord",
-      "date": "2027-01-01T06:20:32.000Z",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZTR3UzNnZm5OcjdqWnlnaEp4VTVQSHVvS19GRHVaUm9GbV9PaTh5M0Q5eVFrdTJFUU5DalI3dlhEak5mRVF3UmNPcmU3bU9rSmF3TWxYUjR4RHExTVdkcnVrV3UxS2lPd3FqNXZRYV94ZkVXNkhOOUs3Y0gxNlNnemFKOFQ3UUhPX0h2RWxPeWpNaFJBQzlvZ3lVNGhGRXRSMXowQXpDc29lLTl0WTczNG8yYUlxOS1hVDRqME93LXRhbUNqREJueUg4QlcxRk0yMmc0?oc=5",
+      "date": "2027-01-01T16:26:53.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdXowTUVkbDRubm8wc2dFMm40bXFlYkZyV1NsU1h1T3ZsOTZZcDY0TDdDS1NqOXRjd3NmR0JYc3l3bWRBMW5RYU9UUDZmSGU1eDQzNkY4azEzQ3k2RmpGZGRKWVBhQmxSVllSeGhHWm9XaGdqNWZnQWFHR1VxVkdyQVNnNVBZZ2hTcUhQMzI2YXB6SXE4NERaUnVicXVOdFFxVm9RUmlXMUNUZ3VlUXRzZU0zSDMyZm4tZWpvM202V21saXNOT2FYRjBiZUpleGtFS0JGQ3BtbC1CSGdkSGZlUy1rTGFQSlh6?oc=5",
       "summary": ""
     },
     {
-      "headline": "Putin hails war effort as Russians wish for peace",
-      "publisher": "Al Jazeera",
-      "date": "2027-01-01T06:01:41.000Z",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQlZfZ0hEa0V5QVY0Y0JrZXVEUzVFUmFUcDNTR3Q5MnVqbFplNGludFlQdm1SZ1FoX2U3b19QNDJhUHJweTFEU0hMejFzMTZLWmQtVkd6X0ZLSXlneTBVUnc4SnE5UXA4LXVUV0pTOThzOEdJMTF3eXhRNVV1R183M0FNVl9DdENLaWJqbE5mOC1GRnFqRnF6Y2VmRTJVaG9p0gGmAUFVX3lxTE5hanNGNHBjSFktdFNwdEFOUmhablp2Rm10dFR5cEdHaTlHaF9pbENJZ2FrcXVhTTZaSDBHam9XNF9Wb3BCemI3UlRJeXBKSWZiYWhnWGtkSGxQNWFpOG5HaEpYTldGNWlTMG5fSVpaUGFiRHhFSElOUk5MYU50UUpfVy15dzV1MlpTVzJvTkp1cWVmX21tVEFEWXZZdUc5bHA0UVpNcmc?oc=5",
+      "headline": "Russia Kills Six Civilians in Ukraine During New Year Truce, Ukrainian Military Says: 58 outlets compared",
+      "publisher": "NewsCord",
+      "date": "2027-01-01T16:26:47.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMFg5em1HanhnblZuR1BRWnpiOWl0VXFiWlpPaGpHOWlGY1hNTFIwaXFIcVJxWEVTV0ViRjVrOE1XUVZEbnNWSWJ2ZjhMaU84NlVNSmZrM1NZRTB4ZmxJcllMSlRIc3hHcDZFa1dvd192eDZYVC05UkxqMkd0RF90M0NsVV9xMnJLWVZhMnByQ0MwWXJNTE02VEF2M1RfdlNyNUpsRk5UNTRpWFdiamtmTm9PTUxIR2hJSGxObGhseWw3MmswX190aklsZGNaaUFWTkVmRExJWkZIVEdseE1fUmNkc2FFMTBjYnc?oc=5",
       "summary": ""
     },
     {
-      "headline": "Russian military losses reach 1,715,836 personnel as Ukrainian forces eliminate 759 troops in past day",
-      "publisher": "UkrMedia News",
-      "date": "2027-01-01T05:58:05.000Z",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwMk1MSTBqNkdzOVh1cERlTHdhTWR6LVRnR3ZKUEE1YmZwY0RPTWM2VGw3VUlFeV9WcmRKOGIyRVZndjdtQWRXQUlEZkZnWDZwbG1zUFp3ZFVTSXljelZaVEtUQkhZQ1VJMGYwWGRKLXY4b29PYnc?oc=5",
+      "headline": "Ukraine war: Russian attack kills 6, both sides say ceasefire violated",
+      "publisher": "The Siasat Daily",
+      "date": "2027-01-01T16:21:03.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNXZmdXphaHkwRThHbmdoN3BGbTJqdm1oTWxqVmV3bElDSzRMX20yZ1lrRnpZUjVwTV9rbjFxdVUxUzFkcjBldDBUZ293dHhrYlNpa2Z5cFd3RUExLWNTMFhHeml4LTV3bVNTcG04dzdkNF9GVndTdnZ6TGlPRXRERlFWbWstMl9LMWpZXzFFRUNNNlRzR1owY0RCUUxpRDlGRWc?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Russia Is Dragging Other Countries Into Its War Through Military Operations Abroad, Sybiha Warns",
+      "publisher": "UNITED24 Media",
+      "date": "2027-01-01T16:09:36.000Z",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVVBFejJ5MjB2MzZKMmFic21BZ0RRY2xiTkNnU3FtWlJrM21hT3h2NVE5amQ0QnJKdjVBMFBjbFh2S3lZeG9HanVKQ3BIeU1fQ2RFcmo0anEzRzhId3JSeDV2bGZ2QU1JajZXMUlxWEVTbFRvQnFxVldoa0lyYnRGYXRzcnNLcVMwQ0RXTXJjUjUwb3oySEd5WnhzVktqSS1aLUR6dWdId211ZE9pdlQ3SGloWkpSNXdFSGJNVF9QSjdfdkZ3YWJ6REtlTk5KQQ?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Russia Ukraine War",
+      "publisher": "timesdaily.com",
+      "date": "2027-01-01T16:02:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMU9jbWFsWU1hWTFOVVR0QTd4bmpLUGJjQURnWjJCWC0zYXFpLW1sT0NmaHdQWFJWTGlqNHJBQzJFTDRCdUJyZG1qZHktN3htTnN4eVIxS0wtdl9XY3BIcjNUZjJPTTZTX2dvRFNTbXJzZXRqQnlTMGVQdHExNnJ1T3JpeDJZNVlvN2N3ek5jbEZyZXl5eGt4Sg?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Sudan’s War Brings the Complexities of Ukraine’s African Strategy into Focus",
+      "publisher": "horn review",
+      "date": "2027-01-01T15:52:47.000Z",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb1pDbzBTMnYzTm5YTUx2NHN1N2hYTFRUQkNNS0dVX0JYcjdKaXNsWGtZVnpXLVpyc0ZpbzliYy14dnFZdUdDbzAyMDBYRnFtb1M0NHZBeTA1d2lWdVRUcXczYTlxQ0dOZDVtQkxkbUFhaEY4VWRrV1R5My01dEJnZDY5TjVncjB3allTZlBFUmNJNmY4WnVJR00zRmxSYnhzdXNENHFSOUo5Q2ZmNGc?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Russia violated new year ceasefire killing six people, says Ukraine",
+      "publisher": "The Guardian",
+      "date": "2027-01-01T15:47:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHo2MG1QazdsWnhhbjhfU2w1LTFTNmxieGVIdjNYMTNBZEtHcTliSzJGNEpKTlFlRnNYR21ULWwyVGRLa2t0Rzk3aUtxV3AwckJlTWMzRDRIUU5IcnNYeE1VRk0yZG5ycmJxa05GUlIwSXNXUzFnMWdacTNZMDF0VmhLOGxRVmx0US1JZmdKaE44NXlDbkk4WGpEczlNcFNpY1lUc2FpemNxeWx6Tld1UGlB?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Russia Targets European Defense Plants With Sabotage as Europe and Ukraine Expand Arms Production",
+      "publisher": "uatv.ua",
+      "date": "2027-01-01T15:05:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTE10WERvNm95R2swdXlrdVBXMll3VGtFMWNDN21lSW5oMnBCUnBldm4xM1pnVjVPcW41OThxUl9tdTJGcVFyLWhJWURWRHdxcm11Sm1qTlRsejJZcTNFYnJkQ2JvWTBBbktZWU5Yc1ljaFZtRVdLbmxxSnBXOFUyZmNUdmtyTG5OMU9hZWQ0TnhfamtyNDFkbF84YjFqalFUZzB3aGhWVjFEY19VallJb0pyajZFUXlY?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Chinese engines fuel Russia's new wave of jet-powered Shaheds",
+      "publisher": "The New Voice of Ukraine",
+      "date": "2027-01-01T15:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWHk0X2E4R2VkWGxmZGQ4aEI4OUxjWGM1TnhYa21lMGh5RHF0YUw0bHp2Zkx2cDV3M1o0akwxNVRnWlFTVWUwcmxDTWp0aE4xU29YR0lfelNsamlUS2I5SUFHTVB6Tm04eU5uTzNfOVR3bFUzRW5aQXlING0wb1llTXAxUElqRzY0NG8wX1NnLTAtLXhaVE9uMS1Oc1NmYlBockhsMzd6XzI1SmdDX0dKWm11RU90anJpbGfSAa8BQVVfeXFMTXY2TUo5WkV0U3lsa0RTU3RjaFluUWZzOHU2dEh1eXJuRjhOanF3MmZadkxmTDROTHJ6YkVac2ZUOFVWODBvMG9XdUgzMlBSaS1rVkd1b09saVZnMmdESmd5YlRkM2VZeG9YZE1aOVhpUWZYbms0aVpoeVhiTkNmSDdpZFI2S193eVFqZkJScEg3MWItMDVnVGJSSU5mczdSMW05dTREMlRWU013a1hoQQ?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "What Ukrainian-Norwegian Desna air defense system could mean for Russian strikes",
+      "publisher": "The Kyiv Independent",
+      "date": "2027-01-01T14:55:53.000Z",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZE9oV2RPZUwxV0lsM3JHaVZQSW5pV3J5ZGhtSFpSYklnN0dyMTZLUjNVWVdOakZiYXpSbjktWUczRlM3eGxTSlFrQnVCbkV0UjMzOFg1UnQ0WkYzejhkXzZkY1BfZFd2VGx3UWRkZU1UUEtpNnE0U0NNelMyRUsxVWFpRVM0dXNUdTdwR0NRRW1oSlJhOHZLUk0yV2xfd1VfT2VqclJrTW9Db0U0WFE?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Russian Soldiers Stage Fake Evacuation to Accuse Ukraine of Ceasefire Violation, Video Shows",
+      "publisher": "UNITED24 Media",
+      "date": "2027-01-01T14:43:28.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaERqcWRNdjVVSUsyUFNPa2t2aEM3NWt1NmRoWTV6Y3d2dnpkYWxDN1R4X0JJaUVyV1RqSlNzMHF5VW53emlNUHRFWExyeUZPejJTOVF5MUYyRW51aWprSHJrU2tIOXUyb0JqWlJzQW5lRHpzakpPZ3AwQ0VpQkxkeVpncDRib0t1WnpNOUtxQ1RJUnlWYVBXc1RXTmsyQ1dhZGM0WnlpQlJMdUx3M0RmdGc2LXpMS1dRWE9QNnVQNzloc2dueHFFVmdSWXdxUWY5VWFXUQ?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Putin unlikely to enter talks to end Ukraine war before spring 2027 – ISW",
+      "publisher": "Ukrinform",
+      "date": "2027-01-01T14:30:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTE1wdFY2bElxY1Z5Tk41dmJHOUhJNjV5RV9CdlVoeFU3RGsxcFVPM3dPSk53YWNJbHNUNkRmekZQVnVQdjQxeU5FanV6RXd1RzRtMDhXVVRrR05rNF9ZYW1wOVBPWDBrM3pTdFpXQ3pFRGVBS0Ryc001V0FiZWhXclQxX2FTczFGUjE3VFNLUDBReTliaTZDLVhsaFFkZFlsbHc1S3o4ZUttbWlfQ1JvU1JEcXdYaEcwZTFxLU56WjNyaFlYaHcxQnJn0gHKAUFVX3lxTE9MTXB0VjZsSXFjVnlOTjV2Ykc5SEk2NXlFX0J2VWh4VTdEazFwVU8zd09KTndhY0lsc1Q2RGZ6RlBWdVB2NDF5TkVqdXpFd3VHNG0wOFdVVGtHTms0X1lhbXA5UE9YMGszelN0WldDekVEZUFLRHJzTTVXQWJlaFdyVDFfYVNzMUZSMTdUU0tQMFF5OWJpNkMtWGxoUWRkWWxsdzVLejhlS21taV9DUm9TUkRxd1hoRzBlMXEtTnpaM3JoWVhodzFCcmc?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Russia’s war against Ukraine will not end soon, Finland will continue supporting Kyiv – Stubb",
+      "publisher": "Цензор.НЕТ",
+      "date": "2027-01-01T14:27:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHFweEJ1X1lYMmJBQTJLNVZvQ0F4UHVaM2RXdWFoWlRWTzhyUjdmM21jdUpEamFiRmxad0V4UG1UczVoVmdTVUs3b3ZELXdxYTNyeHV2X2RNVUJ4Q3NVc3Y3d3FtcHRlaTZoYTdnT09zMmgxRDJvaDRDUHdfQjc3N3BZV0VLVjlaR2NPYUVCeGVvSnduOWt3RWN0NjY1VzJKNnZoOEdQRmtNNHYwLS15VHlYdTFQZFFuaEdvVGFoeXMtcm8?oc=5",
+      "summary": ""
+    },
+    {
+      "headline": "Ukraine Attacks Russian Energy Sites – What Has Been Hit?",
+      "publisher": "EnergyNow.com",
+      "date": "2027-01-01T14:25:13.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlhqMWE2YWV1QVVJX1hHeVpsQk8wWFFlVjRCNkdfaFRKdGpMeDZfMXVjeEh6U1FzbldjVHZoY2xQNk1OaUxzRUpncUF1ME1JU0xETDUwZmY1aGs3YVItNlhQbU5XWHRueHZBUkZ1c3VXa0JNUkFnUDExSmhnWWNXR1hITkdBVmxlMXluLTl3?oc=5",
       "summary": ""
     }
   ]
